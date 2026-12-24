@@ -1,0 +1,217 @@
+{
+  "split_stats": {
+    "raw_rows": 15411,
+    "clean_rows": 15244,
+    "duplicates_removed": 167,
+    "train_rows": 12195,
+    "test_rows": 3049,
+    "unique_brands_clean": 31,
+    "unique_models_clean": 120,
+    "seats_imputed_count": 2,
+    "km_cap_used": null,
+    "km_rows_capped": 0,
+    "unseen_models_in_test": [
+      "C",
+      "GTC4Lusso"
+    ],
+    "unseen_brands_in_test": [
+      "Ferrari",
+      "Mercedes-AMG"
+    ]
+  },
+  "ablation_5fold_cv": [
+    {
+      "experiment": "A1: Raw Target | Base Feats | TargetCV",
+      "cv_rmse_mean": 244988.76,
+      "cv_rmse_std": 86940.06,
+      "cv_mae_mean": 97846.48,
+      "cv_r2_mean": 0.9134,
+      "cv_r2_std": 0.04197,
+      "cv_mape_pct": 13.33,
+      "elapsed_sec": 70.54
+    },
+    {
+      "experiment": "A2: Raw Target | +Eng Feats | TargetCV",
+      "cv_rmse_mean": 245647.01,
+      "cv_rmse_std": 87380.47,
+      "cv_mae_mean": 98373.3,
+      "cv_r2_mean": 0.91309,
+      "cv_r2_std": 0.04212,
+      "cv_mape_pct": 13.35,
+      "elapsed_sec": 47.53
+    },
+    {
+      "experiment": "A3: Raw Target | Base Feats | Ordinal",
+      "cv_rmse_mean": 253937.43,
+      "cv_rmse_std": 81774.53,
+      "cv_mae_mean": 103054.22,
+      "cv_r2_mean": 0.90771,
+      "cv_r2_std": 0.03855,
+      "cv_mape_pct": 13.88,
+      "elapsed_sec": 39.52
+    },
+    {
+      "experiment": "A4: Log1p Target | Base Feats | TargetCV",
+      "cv_rmse_mean": 265607.32,
+      "cv_rmse_std": 129768.7,
+      "cv_mae_mean": 98255.13,
+      "cv_r2_mean": 0.89566,
+      "cv_r2_std": 0.07934,
+      "cv_mape_pct": 13.02,
+      "elapsed_sec": 49.69
+    },
+    {
+      "experiment": "A5: Log1p Target | Base Feats | Ordinal",
+      "cv_rmse_mean": 257476.23,
+      "cv_rmse_std": 94550.47,
+      "cv_mae_mean": 101421.46,
+      "cv_r2_mean": 0.90529,
+      "cv_r2_std": 0.04751,
+      "cv_mape_pct": 13.44,
+      "elapsed_sec": 48.29
+    },
+    {
+      "experiment": "A6: Raw Target | Base | No km_cap",
+      "cv_rmse_mean": 244894.78,
+      "cv_rmse_std": 86907.61,
+      "cv_mae_mean": 97840.31,
+      "cv_r2_mean": 0.91346,
+      "cv_r2_std": 0.04194,
+      "cv_mape_pct": 13.33,
+      "elapsed_sec": 42.9
+    }
+  ],
+  "ablation_decisions": {
+    "use_engineered_features": false,
+    "use_km_cap": false,
+    "encoder_type": "target_cv"
+  },
+  "tuning": {
+    "raw_target": {
+      "best_cv_rmse": 243733.47,
+      "best_params": {
+        "n_estimators": 300,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_samples": null,
+        "max_features": 0.6,
+        "max_depth": 18
+      },
+      "elapsed_sec": 582.17
+    },
+    "log1p_target": {
+      "best_cv_rmse": 263000.51,
+      "best_params": {
+        "n_estimators": 300,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_samples": null,
+        "max_features": 0.6,
+        "max_depth": 18
+      },
+      "elapsed_sec": 487.7
+    }
+  },
+  "evaluations": [
+    {
+      "model": "Baseline RF (Base Feats, Raw Target)",
+      "train": {
+        "rmse": 137656.61,
+        "mae": 55681.28,
+        "median_ae": 30680.0,
+        "r2": 0.97329,
+        "mape_pct": 7.87
+      },
+      "test_all": {
+        "rmse": 478907.94,
+        "mae": 101802.92,
+        "median_ae": 53860.0,
+        "r2": 0.80288,
+        "mape_pct": 13.18
+      },
+      "test_le_1cr": {
+        "rmse": 188235.41,
+        "mae": 93858.42,
+        "median_ae": 53832.5,
+        "r2": 0.94728,
+        "mape_pct": 13.16
+      },
+      "n_test_gt_1cr": 1
+    },
+    {
+      "model": "Tuned RF (Base Feats, Raw Target)",
+      "train": {
+        "rmse": 153511.98,
+        "mae": 59224.27,
+        "median_ae": 34636.8,
+        "r2": 0.96679,
+        "mape_pct": 8.54
+      },
+      "test_all": {
+        "rmse": 518061.66,
+        "mae": 100614.74,
+        "median_ae": 53781.41,
+        "r2": 0.76934,
+        "mape_pct": 13.0
+      },
+      "test_le_1cr": {
+        "rmse": 176942.37,
+        "mae": 91826.71,
+        "median_ae": 53725.77,
+        "r2": 0.95341,
+        "mape_pct": 12.98
+      },
+      "n_test_gt_1cr": 1
+    },
+    {
+      "model": "Tuned RF (Base Feats, Log1p Target)",
+      "train": {
+        "rmse": 176106.73,
+        "mae": 58778.27,
+        "median_ae": 34098.79,
+        "r2": 0.95629,
+        "mape_pct": 8.16
+      },
+      "test_all": {
+        "rmse": 607855.08,
+        "mae": 102813.26,
+        "median_ae": 52768.19,
+        "r2": 0.68245,
+        "mape_pct": 12.69
+      },
+      "test_le_1cr": {
+        "rmse": 184902.86,
+        "mae": 92356.72,
+        "median_ae": 52753.51,
+        "r2": 0.94913,
+        "mape_pct": 12.67
+      },
+      "n_test_gt_1cr": 1
+    }
+  ],
+  "selected_model": {
+    "name": "Tuned RF (Base Feats, Raw Target)",
+    "selection_criterion": "Lowest 5-fold CV RMSE on raw INR target (zero test-set peeking)",
+    "log_target": false,
+    "use_engineered_features": false,
+    "use_km_cap": false,
+    "best_cv_rmse": 243733.47,
+    "best_params": {
+      "n_estimators": 300,
+      "min_samples_split": 2,
+      "min_samples_leaf": 1,
+      "max_samples": null,
+      "max_features": 0.6,
+      "max_depth": 18
+    },
+    "artifact_path": "models\\car_price_pipeline.joblib",
+    "artifact_size_mb": 47.03,
+    "alt_artifact_path": "models\\car_price_pipeline_alt.joblib",
+    "alt_artifact_size_mb": 57.81
+  },
+  "reference_artifact_comparison": {
+    "exists": true,
+    "size_mb": 228.9,
+    "notes": "Built in scikit-learn 1.6.1 with n_estimators=500, max_depth=15, max_features=7, unsmoothed mean target encoding, ISUZU/Isuzu unmerged, 118/120 models mapped. Exact original train/test split is unknown, so direct holdout scoring would risk train-test overlap leakage."
+  }
+}

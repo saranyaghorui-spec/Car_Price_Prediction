@@ -1,0 +1,467 @@
+{
+  "raw_shape": [
+    15411,
+    14
+  ],
+  "columns": [
+    "Unnamed: 0",
+    "car_name",
+    "brand",
+    "model",
+    "vehicle_age",
+    "km_driven",
+    "seller_type",
+    "fuel_type",
+    "transmission_type",
+    "mileage",
+    "engine",
+    "max_power",
+    "seats",
+    "selling_price"
+  ],
+  "missing_values": {
+    "Unnamed: 0": 0,
+    "car_name": 0,
+    "brand": 0,
+    "model": 0,
+    "vehicle_age": 0,
+    "km_driven": 0,
+    "seller_type": 0,
+    "fuel_type": 0,
+    "transmission_type": 0,
+    "mileage": 0,
+    "engine": 0,
+    "max_power": 0,
+    "seats": 0,
+    "selling_price": 0
+  },
+  "duplicates_excl_index": 167,
+  "duplicates_features_only_excl_target": 1416,
+  "numeric_summary": {
+    "vehicle_age": {
+      "count": 15411.0,
+      "mean": 6.04,
+      "std": 3.01,
+      "min": 0.0,
+      "1%": 1.0,
+      "5%": 2.0,
+      "25%": 4.0,
+      "50%": 6.0,
+      "75%": 8.0,
+      "95%": 12.0,
+      "99%": 14.0,
+      "max": 29.0
+    },
+    "km_driven": {
+      "count": 15411.0,
+      "mean": 55616.48,
+      "std": 51618.55,
+      "min": 100.0,
+      "1%": 4000.0,
+      "5%": 10000.0,
+      "25%": 30000.0,
+      "50%": 50000.0,
+      "75%": 70000.0,
+      "95%": 120000.0,
+      "99%": 180000.0,
+      "max": 3800000.0
+    },
+    "mileage": {
+      "count": 15411.0,
+      "mean": 19.7,
+      "std": 4.17,
+      "min": 4.0,
+      "1%": 11.0,
+      "5%": 12.8,
+      "25%": 17.0,
+      "50%": 19.67,
+      "75%": 22.7,
+      "95%": 26.59,
+      "99%": 28.4,
+      "max": 33.54
+    },
+    "engine": {
+      "count": 15411.0,
+      "mean": 1486.06,
+      "std": 521.11,
+      "min": 793.0,
+      "1%": 796.0,
+      "5%": 998.0,
+      "25%": 1197.0,
+      "50%": 1248.0,
+      "75%": 1582.0,
+      "95%": 2523.0,
+      "99%": 2993.0,
+      "max": 6592.0
+    },
+    "max_power": {
+      "count": 15411.0,
+      "mean": 100.59,
+      "std": 42.97,
+      "min": 38.4,
+      "1%": 46.3,
+      "5%": 58.16,
+      "25%": 74.0,
+      "50%": 88.5,
+      "75%": 117.3,
+      "95%": 184.0,
+      "99%": 258.0,
+      "max": 626.0
+    },
+    "seats": {
+      "count": 15411.0,
+      "mean": 5.33,
+      "std": 0.81,
+      "min": 0.0,
+      "1%": 5.0,
+      "5%": 5.0,
+      "25%": 5.0,
+      "50%": 5.0,
+      "75%": 5.0,
+      "95%": 7.0,
+      "99%": 8.0,
+      "max": 9.0
+    },
+    "selling_price": {
+      "count": 15411.0,
+      "mean": 774971.12,
+      "std": 894128.36,
+      "min": 40000.0,
+      "1%": 120100.0,
+      "5%": 215000.0,
+      "25%": 385000.0,
+      "50%": 556000.0,
+      "75%": 825000.0,
+      "95%": 2050000.0,
+      "99%": 4545000.0,
+      "max": 39500000.0
+    }
+  },
+  "skewness": {
+    "vehicle_age": 0.834,
+    "km_driven": 28.173,
+    "mileage": 0.105,
+    "engine": 1.666,
+    "max_power": 2.485,
+    "seats": 2.04,
+    "selling_price": 10.047
+  },
+  "categorical_unique_counts": {
+    "car_name": 121,
+    "brand": 32,
+    "model": 120,
+    "seller_type": 3,
+    "fuel_type": 5,
+    "transmission_type": 2
+  },
+  "seller_type_counts": {
+    "Dealer": 9539,
+    "Individual": 5699,
+    "Trustmark Dealer": 173
+  },
+  "fuel_type_counts": {
+    "Petrol": 7643,
+    "Diesel": 7419,
+    "CNG": 301,
+    "LPG": 44,
+    "Electric": 4
+  },
+  "transmission_type_counts": {
+    "Manual": 12225,
+    "Automatic": 3186
+  },
+  "seats_counts": {
+    "0": 2,
+    "2": 7,
+    "4": 77,
+    "5": 12910,
+    "6": 127,
+    "7": 1922,
+    "8": 311,
+    "9": 55
+  },
+  "brand_counts": {
+    "Maruti": 4992,
+    "Hyundai": 2982,
+    "Honda": 1485,
+    "Mahindra": 1011,
+    "Toyota": 793,
+    "Ford": 790,
+    "Volkswagen": 620,
+    "Renault": 536,
+    "BMW": 439,
+    "Tata": 430,
+    "Mercedes-Benz": 337,
+    "Skoda": 334,
+    "Audi": 192,
+    "Datsun": 170,
+    "Jaguar": 59,
+    "Land Rover": 51,
+    "Jeep": 41,
+    "Kia": 32,
+    "Porsche": 21,
+    "Volvo": 20,
+    "MG": 19,
+    "Mini": 17,
+    "Nissan": 11,
+    "Lexus": 10,
+    "Isuzu": 8,
+    "Bentley": 3,
+    "Maserati": 2,
+    "ISUZU": 2,
+    "Ferrari": 1,
+    "Mercedes-AMG": 1,
+    "Rolls-Royce": 1,
+    "Force": 1
+  },
+  "anomalies": {
+    "seats_zero_rows": [
+      {
+        "car_name": "Honda City",
+        "vehicle_age": 18,
+        "engine": 1493,
+        "selling_price": 115000
+      },
+      {
+        "car_name": "Nissan Kicks",
+        "vehicle_age": 2,
+        "engine": 1461,
+        "selling_price": 1154000
+      }
+    ],
+    "vehicle_age_zero_count": 5,
+    "mileage_le_0_count": 0,
+    "engine_le_0_count": 0,
+    "max_power_le_0_count": 0,
+    "km_driven_gt_500k": [
+      {
+        "car_name": "Ford Figo",
+        "vehicle_age": 10,
+        "km_driven": 570000,
+        "selling_price": 200000
+      },
+      {
+        "car_name": "Renault Duster",
+        "vehicle_age": 4,
+        "km_driven": 850000,
+        "selling_price": 850000
+      },
+      {
+        "car_name": "Volkswagen Vento",
+        "vehicle_age": 9,
+        "km_driven": 830000,
+        "selling_price": 380000
+      },
+      {
+        "car_name": "Ford Ecosport",
+        "vehicle_age": 6,
+        "km_driven": 720000,
+        "selling_price": 675000
+      },
+      {
+        "car_name": "Toyota Fortuner",
+        "vehicle_age": 2,
+        "km_driven": 590000,
+        "selling_price": 2850000
+      },
+      {
+        "car_name": "Toyota Innova",
+        "vehicle_age": 6,
+        "km_driven": 950000,
+        "selling_price": 950000
+      },
+      {
+        "car_name": "Skoda Rapid",
+        "vehicle_age": 5,
+        "km_driven": 675000,
+        "selling_price": 675000
+      },
+      {
+        "car_name": "Honda Jazz",
+        "vehicle_age": 4,
+        "km_driven": 525000,
+        "selling_price": 525000
+      },
+      {
+        "car_name": "Hyundai Creta",
+        "vehicle_age": 6,
+        "km_driven": 825000,
+        "selling_price": 825000
+      },
+      {
+        "car_name": "Volkswagen Polo",
+        "vehicle_age": 5,
+        "km_driven": 820000,
+        "selling_price": 695000
+      },
+      {
+        "car_name": "Mercedes-Benz E-Class",
+        "vehicle_age": 9,
+        "km_driven": 1325000,
+        "selling_price": 1350000
+      },
+      {
+        "car_name": "Mahindra XUV500",
+        "vehicle_age": 5,
+        "km_driven": 3800000,
+        "selling_price": 1225000
+      }
+    ],
+    "selling_price_gt_1cr": [
+      {
+        "car_name": "Bentley Continental",
+        "vehicle_age": 9,
+        "km_driven": 9000,
+        "max_power": 626.0,
+        "selling_price": 14500000
+      },
+      {
+        "car_name": "Mercedes-Benz S-Class",
+        "vehicle_age": 5,
+        "km_driven": 41000,
+        "max_power": 362.9,
+        "selling_price": 11000000
+      },
+      {
+        "car_name": "Ferrari GTC4Lusso",
+        "vehicle_age": 2,
+        "km_driven": 3800,
+        "max_power": 601.0,
+        "selling_price": 39500000
+      },
+      {
+        "car_name": "Porsche Cayenne",
+        "vehicle_age": 4,
+        "km_driven": 24000,
+        "max_power": 440.0,
+        "selling_price": 11100000
+      },
+      {
+        "car_name": "Mercedes-Benz S-Class",
+        "vehicle_age": 3,
+        "km_driven": 4000,
+        "max_power": 459.0,
+        "selling_price": 13000000
+      },
+      {
+        "car_name": "Rolls-Royce Ghost",
+        "vehicle_age": 4,
+        "km_driven": 5000,
+        "max_power": 563.0,
+        "selling_price": 24200000
+      },
+      {
+        "car_name": "Mercedes-Benz S-Class",
+        "vehicle_age": 2,
+        "km_driven": 18000,
+        "max_power": 362.07,
+        "selling_price": 11000000
+      }
+    ],
+    "top_5_expensive": [
+      {
+        "car_name": "Ferrari GTC4Lusso",
+        "brand": "Ferrari",
+        "vehicle_age": 2,
+        "km_driven": 3800,
+        "max_power": 601.0,
+        "selling_price": 39500000
+      },
+      {
+        "car_name": "Rolls-Royce Ghost",
+        "brand": "Rolls-Royce",
+        "vehicle_age": 4,
+        "km_driven": 5000,
+        "max_power": 563.0,
+        "selling_price": 24200000
+      },
+      {
+        "car_name": "Bentley Continental",
+        "brand": "Bentley",
+        "vehicle_age": 9,
+        "km_driven": 9000,
+        "max_power": 626.0,
+        "selling_price": 14500000
+      },
+      {
+        "car_name": "Mercedes-Benz S-Class",
+        "brand": "Mercedes-Benz",
+        "vehicle_age": 3,
+        "km_driven": 4000,
+        "max_power": 459.0,
+        "selling_price": 13000000
+      },
+      {
+        "car_name": "Porsche Cayenne",
+        "brand": "Porsche",
+        "vehicle_age": 4,
+        "km_driven": 24000,
+        "max_power": 440.0,
+        "selling_price": 11100000
+      }
+    ],
+    "bottom_5_cheapest": [
+      {
+        "car_name": "Maruti Wagon R",
+        "brand": "Maruti",
+        "vehicle_age": 21,
+        "km_driven": 80000,
+        "max_power": 67.1,
+        "selling_price": 40000
+      },
+      {
+        "car_name": "Maruti Alto",
+        "brand": "Maruti",
+        "vehicle_age": 17,
+        "km_driven": 110000,
+        "max_power": 46.3,
+        "selling_price": 45000
+      },
+      {
+        "car_name": "Maruti Alto",
+        "brand": "Maruti",
+        "vehicle_age": 19,
+        "km_driven": 120000,
+        "max_power": 47.0,
+        "selling_price": 50000
+      },
+      {
+        "car_name": "Honda City",
+        "brand": "Honda",
+        "vehicle_age": 19,
+        "km_driven": 110000,
+        "max_power": 100.0,
+        "selling_price": 50000
+      },
+      {
+        "car_name": "Maruti Wagon R",
+        "brand": "Maruti",
+        "vehicle_age": 17,
+        "km_driven": 50000,
+        "max_power": 67.1,
+        "selling_price": 50000
+      }
+    ],
+    "brand_casing_collisions": {
+      "isuzu": [
+        "ISUZU",
+        "Isuzu"
+      ]
+    },
+    "models_shared_across_brands": {
+      "MUX": [
+        "ISUZU",
+        "Isuzu"
+      ]
+    }
+  },
+  "correlations_with_target": {
+    "selling_price": 1.0,
+    "max_power": 0.7502,
+    "engine": 0.5858,
+    "seats": 0.115,
+    "km_driven": -0.08,
+    "vehicle_age": -0.2419,
+    "mileage": -0.3055
+  }
+}

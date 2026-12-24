@@ -1,0 +1,98 @@
+[
+  {
+    "car_name": "Maruti Swift",
+    "vehicle_age": 4,
+    "km_driven": 35000,
+    "fuel_type": "Petrol",
+    "transmission_type": "Manual",
+    "engine": "1197 CC",
+    "max_power": "81.80 bhp",
+    "seats": 5,
+    "predicted_price_inr": 527037,
+    "predicted_price_lakhs": 5.27
+  },
+  {
+    "car_name": "Hyundai Creta",
+    "vehicle_age": 3,
+    "km_driven": 28000,
+    "fuel_type": "Diesel",
+    "transmission_type": "Automatic",
+    "engine": "1493 CC",
+    "max_power": "113.4 bhp",
+    "seats": 5,
+    "predicted_price_inr": 1163403,
+    "predicted_price_lakhs": 11.63
+  },
+  {
+    "car_name": "Honda City",
+    "vehicle_age": 7,
+    "km_driven": 68000,
+    "fuel_type": "Petrol",
+    "transmission_type": "Manual",
+    "engine": 1497,
+    "max_power": 117.3,
+    "seats": 5,
+    "predicted_price_inr": 545899,
+    "predicted_price_lakhs": 5.46
+  },
+  {
+    "car_name": "Toyota Innova",
+    "vehicle_age": 5,
+    "km_driven": 75000,
+    "fuel_type": "Diesel",
+    "transmission_type": "Manual",
+    "engine": 2494,
+    "max_power": 100.6,
+    "seats": 7,
+    "predicted_price_inr": 1048773,
+    "predicted_price_lakhs": 10.49
+  },
+  {
+    "car_name": "BMW 3 Series",
+    "vehicle_age": 4,
+    "km_driven": 32000,
+    "fuel_type": "Diesel",
+    "transmission_type": "Automatic",
+    "engine": 1995,
+    "max_power": 188.0,
+    "seats": 5,
+    "predicted_price_inr": 3045163,
+    "predicted_price_lakhs": 30.45
+  },
+  {
+    "car_name": "Maruti Alto",
+    "vehicle_age": 10,
+    "km_driven": 90000,
+    "fuel_type": "Petrol",
+    "transmission_type": "Manual",
+    "engine": 796,
+    "max_power": 47.3,
+    "seats": 5,
+    "predicted_price_inr": 175516,
+    "predicted_price_lakhs": 1.76
+  },
+  {
+    "car_name": "ISUZU MUX",
+    "vehicle_age": 3,
+    "km_driven": "42,000",
+    "fuel_type": "Diesel",
+    "transmission_type": "Automatic",
+    "engine": "2999 CC",
+    "max_power": "174.3 bhp",
+    "seats": 0,
+    "predicted_price_inr": 3000100,
+    "predicted_price_lakhs": 30.0
+  },
+  {
+    "car_name": "Rivian R1S",
+    "vehicle_age": 2,
+    "km_driven": 15000,
+    "fuel_type": "Electric",
+    "transmission_type": "Automatic",
+    "engine": 2000,
+    "max_power": 250.0,
+    "seats": 7,
+    "predicted_price_inr": 5043220,
+    "predicted_price_lakhs": 50.43
+  }
+]

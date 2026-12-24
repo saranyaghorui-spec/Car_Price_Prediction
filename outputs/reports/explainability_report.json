@@ -1,0 +1,361 @@
+{
+  "is_log_target": false,
+  "mdi_feature_importance": [
+    {
+      "feature": "max_power",
+      "mdi_importance": 0.4280956737268439,
+      "mdi_importance_pct": 42.81
+    },
+    {
+      "feature": "model",
+      "mdi_importance": 0.2340727249278884,
+      "mdi_importance_pct": 23.41
+    },
+    {
+      "feature": "vehicle_age",
+      "mdi_importance": 0.12443854033915898,
+      "mdi_importance_pct": 12.44
+    },
+    {
+      "feature": "brand",
+      "mdi_importance": 0.0775448146281527,
+      "mdi_importance_pct": 7.75
+    },
+    {
+      "feature": "km_driven",
+      "mdi_importance": 0.057935683141326584,
+      "mdi_importance_pct": 5.79
+    },
+    {
+      "feature": "engine",
+      "mdi_importance": 0.052133301875757806,
+      "mdi_importance_pct": 5.21
+    },
+    {
+      "feature": "mileage",
+      "mdi_importance": 0.015803184678295015,
+      "mdi_importance_pct": 1.58
+    },
+    {
+      "feature": "seats",
+      "mdi_importance": 0.003318631353835448,
+      "mdi_importance_pct": 0.33
+    },
+    {
+      "feature": "transmission_type_Manual",
+      "mdi_importance": 0.0026325054179948057,
+      "mdi_importance_pct": 0.26
+    },
+    {
+      "feature": "seller_type_Individual",
+      "mdi_importance": 0.002245800902988593,
+      "mdi_importance_pct": 0.22
+    },
+    {
+      "feature": "fuel_type_Petrol",
+      "mdi_importance": 0.000883027206112223,
+      "mdi_importance_pct": 0.09
+    },
+    {
+      "feature": "fuel_type_Diesel",
+      "mdi_importance": 0.0008744722587640943,
+      "mdi_importance_pct": 0.09
+    },
+    {
+      "feature": "seller_type_Trustmark Dealer",
+      "mdi_importance": 1.667586999397705e-05,
+      "mdi_importance_pct": 0.0
+    },
+    {
+      "feature": "fuel_type_Electric",
+      "mdi_importance": 3.6771455225885304e-06,
+      "mdi_importance_pct": 0.0
+    },
+    {
+      "feature": "fuel_type_LPG",
+      "mdi_importance": 1.2865273650160476e-06,
+      "mdi_importance_pct": 0.0
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "max_power",
+      "perm_rmse_increase_all_inr": 428479.96,
+      "perm_rmse_std_all_inr": 2837.17,
+      "perm_rmse_increase_le1cr_inr": 459457.64,
+      "perm_rmse_std_le1cr_inr": 11352.55
+    },
+    {
+      "feature": "vehicle_age",
+      "perm_rmse_increase_all_inr": 187831.69,
+      "perm_rmse_std_all_inr": 7666.19,
+      "perm_rmse_increase_le1cr_inr": 308900.75,
+      "perm_rmse_std_le1cr_inr": 8524.61
+    },
+    {
+      "feature": "model",
+      "perm_rmse_increase_all_inr": 127653.7,
+      "perm_rmse_std_all_inr": 4253.86,
+      "perm_rmse_increase_le1cr_inr": 248009.22,
+      "perm_rmse_std_le1cr_inr": 2599.48
+    },
+    {
+      "feature": "brand",
+      "perm_rmse_increase_all_inr": 24644.32,
+      "perm_rmse_std_all_inr": 944.21,
+      "perm_rmse_increase_le1cr_inr": 63338.86,
+      "perm_rmse_std_le1cr_inr": 3394.66
+    },
+    {
+      "feature": "km_driven",
+      "perm_rmse_increase_all_inr": 46821.7,
+      "perm_rmse_std_all_inr": 13337.67,
+      "perm_rmse_increase_le1cr_inr": 56464.05,
+      "perm_rmse_std_le1cr_inr": 5404.94
+    },
+    {
+      "feature": "engine",
+      "perm_rmse_increase_all_inr": 23613.67,
+      "perm_rmse_std_all_inr": 3260.7,
+      "perm_rmse_increase_le1cr_inr": 17939.32,
+      "perm_rmse_std_le1cr_inr": 757.44
+    },
+    {
+      "feature": "mileage",
+      "perm_rmse_increase_all_inr": 9114.57,
+      "perm_rmse_std_all_inr": 841.25,
+      "perm_rmse_increase_le1cr_inr": 16117.58,
+      "perm_rmse_std_le1cr_inr": 2241.47
+    },
+    {
+      "feature": "fuel_type",
+      "perm_rmse_increase_all_inr": 862.34,
+      "perm_rmse_std_all_inr": 388.71,
+      "perm_rmse_increase_le1cr_inr": 3169.7,
+      "perm_rmse_std_le1cr_inr": 1026.18
+    },
+    {
+      "feature": "transmission_type",
+      "perm_rmse_increase_all_inr": 2405.78,
+      "perm_rmse_std_all_inr": 1193.82,
+      "perm_rmse_increase_le1cr_inr": 2684.57,
+      "perm_rmse_std_le1cr_inr": 353.91
+    },
+    {
+      "feature": "seats",
+      "perm_rmse_increase_all_inr": 4151.25,
+      "perm_rmse_std_all_inr": 66.27,
+      "perm_rmse_increase_le1cr_inr": 1149.03,
+      "perm_rmse_std_le1cr_inr": 218.31
+    },
+    {
+      "feature": "seller_type",
+      "perm_rmse_increase_all_inr": -3360.85,
+      "perm_rmse_std_all_inr": 2936.56,
+      "perm_rmse_increase_le1cr_inr": 813.55,
+      "perm_rmse_std_le1cr_inr": 313.96
+    }
+  ],
+  "error_by_price_segment": [
+    {
+      "segment": "< \u20b93L",
+      "count": 442,
+      "mae_inr": 43995.0,
+      "median_ae_inr": 33867.0,
+      "rmse_inr": 57492.0,
+      "mape_pct": 20.89
+    },
+    {
+      "segment": "\u20b93L\u20136L",
+      "count": 1271,
+      "mae_inr": 56846.0,
+      "median_ae_inr": 45925.0,
+      "rmse_inr": 80665.0,
+      "mape_pct": 12.63
+    },
+    {
+      "segment": "\u20b96L\u201310L",
+      "count": 839,
+      "mae_inr": 75749.0,
+      "median_ae_inr": 57267.0,
+      "rmse_inr": 105467.0,
+      "mape_pct": 9.95
+    },
+    {
+      "segment": "\u20b910L\u201325L",
+      "count": 383,
+      "mae_inr": 179225.0,
+      "median_ae_inr": 140622.0,
+      "rmse_inr": 240180.0,
+      "mape_pct": 12.06
+    },
+    {
+      "segment": "\u20b925L\u20131Cr",
+      "count": 113,
+      "mae_inr": 495516.0,
+      "median_ae_inr": 326573.0,
+      "rmse_inr": 693019.0,
+      "mape_pct": 11.59
+    },
+    {
+      "segment": "> \u20b91Cr",
+      "count": 1,
+      "mae_inr": 26886540.0,
+      "median_ae_inr": 26886540.0,
+      "rmse_inr": 26886540.0,
+      "mape_pct": 68.07
+    }
+  ],
+  "error_by_fuel_type": [
+    {
+      "fuel_type": "CNG",
+      "count": 57,
+      "mae_inr": 44596.0,
+      "mape_pct": 10.95,
+      "r2": 0.7953
+    },
+    {
+      "fuel_type": "Diesel",
+      "count": 1435,
+      "mae_inr": 124414.0,
+      "mape_pct": 13.74,
+      "r2": 0.9531
+    },
+    {
+      "fuel_type": "LPG",
+      "count": 11,
+      "mae_inr": 40312.0,
+      "mape_pct": 21.17,
+      "r2": 0.7204
+    },
+    {
+      "fuel_type": "Petrol",
+      "count": 1546,
+      "mae_inr": 81019.0,
+      "mape_pct": 12.33,
+      "r2": 0.6276
+    }
+  ],
+  "top_10_largest_errors": [
+    {
+      "brand": "Ferrari",
+      "model": "GTC4Lusso",
+      "vehicle_age": 2.0,
+      "km_driven": 3800.0,
+      "max_power": 601.0,
+      "fuel_type": "Petrol",
+      "actual_price": 39500000.0,
+      "predicted_price": 12613460.0,
+      "abs_error": 26886540.0,
+      "pct_error": 68.1
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Rover",
+      "vehicle_age": 4.0,
+      "km_driven": 9500.0,
+      "max_power": 296.0,
+      "fuel_type": "Diesel",
+      "actual_price": 9200000.0,
+      "predicted_price": 6928717.0,
+      "abs_error": 2271283.0,
+      "pct_error": 24.7
+    },
+    {
+      "brand": "Mercedes-Benz",
+      "model": "GL-Class",
+      "vehicle_age": 3.0,
+      "km_driven": 15000.0,
+      "max_power": 362.0,
+      "fuel_type": "Petrol",
+      "actual_price": 6000000.0,
+      "predicted_price": 8105353.0,
+      "abs_error": 2105353.0,
+      "pct_error": 35.1
+    },
+    {
+      "brand": "Bentley",
+      "model": "Continental",
+      "vehicle_age": 9.0,
+      "km_driven": 37500.0,
+      "max_power": 600.0,
+      "fuel_type": "Petrol",
+      "actual_price": 5200000.0,
+      "predicted_price": 7040983.0,
+      "abs_error": 1840983.0,
+      "pct_error": 35.4
+    },
+    {
+      "brand": "BMW",
+      "model": "5",
+      "vehicle_age": 3.0,
+      "km_driven": 30660.0,
+      "max_power": 187.74,
+      "fuel_type": "Diesel",
+      "actual_price": 5595000.0,
+      "predicted_price": 3768158.0,
+      "abs_error": 1826842.0,
+      "pct_error": 32.7
+    },
+    {
+      "brand": "Audi",
+      "model": "A6",
+      "vehicle_age": 1.0,
+      "km_driven": 3000.0,
+      "max_power": 241.3,
+      "fuel_type": "Petrol",
+      "actual_price": 4600000.0,
+      "predicted_price": 6256220.0,
+      "abs_error": 1656220.0,
+      "pct_error": 36.0
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Rover",
+      "vehicle_age": 3.0,
+      "km_driven": 13000.0,
+      "max_power": 237.36,
+      "fuel_type": "Petrol",
+      "actual_price": 7000000.0,
+      "predicted_price": 5366587.0,
+      "abs_error": 1633413.0,
+      "pct_error": 23.3
+    },
+    {
+      "brand": "Jaguar",
+      "model": "XE",
+      "vehicle_age": 4.0,
+      "km_driven": 15000.0,
+      "max_power": 197.13,
+      "fuel_type": "Petrol",
+      "actual_price": 2700000.0,
+      "predicted_price": 4317558.0,
+      "abs_error": 1617558.0,
+      "pct_error": 59.9
+    },
+    {
+      "brand": "Volvo",
+      "model": "XC90",
+      "vehicle_age": 2.0,
+      "km_driven": 25500.0,
+      "max_power": 235.0,
+      "fuel_type": "Diesel",
+      "actual_price": 6975000.0,
+      "predicted_price": 5380333.0,
+      "abs_error": 1594667.0,
+      "pct_error": 22.9
+    },
+    {
+      "brand": "Land Rover",
+      "model": "Rover",
+      "vehicle_age": 7.0,
+      "km_driven": 61000.0,
+      "max_power": 296.0,
+      "fuel_type": "Diesel",
+      "actual_price": 5700000.0,
+      "predicted_price": 4239987.0,
+      "abs_error": 1460013.0,
+      "pct_error": 25.6
+    }
+  ]
+}
